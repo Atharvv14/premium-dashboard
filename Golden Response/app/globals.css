@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 40% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --primary: 184 74% 32%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 30 55% 94%;
+  --secondary-foreground: 222 47% 11%;
+  --muted: 210 30% 94%;
+  --muted-foreground: 215 16% 47%;
+  --accent: 14 86% 57%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 214 32% 88%;
+  --input: 214 32% 88%;
+  --ring: 184 74% 32%;
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: 220 25% 8%;
+  --foreground: 210 30% 96%;
+  --card: 220 22% 11%;
+  --card-foreground: 210 30% 96%;
+  --primary: 180 69% 44%;
+  --primary-foreground: 220 25% 8%;
+  --secondary: 224 18% 16%;
+  --secondary-foreground: 210 30% 96%;
+  --muted: 224 18% 16%;
+  --muted-foreground: 215 20% 70%;
+  --accent: 18 92% 63%;
+  --accent-foreground: 220 25% 8%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 224 18% 20%;
+  --input: 224 18% 20%;
+  --ring: 180 69% 44%;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+}
+
+::selection {
+  background: hsl(var(--primary) / 0.25);
+}
+
+.glass {
+  @apply border border-white/40 bg-white/70 shadow-soft backdrop-blur-xl dark:border-white/10 dark:bg-white/5;
+}
+
+.dashboard-grid {
+  background-image:
+    linear-gradient(to right, hsl(var(--border) / 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, hsl(var(--border) / 0.35) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
